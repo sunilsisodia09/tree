@@ -1,0 +1,373 @@
+
+.activities-page {
+  background: #fff;
+  color: #171717;
+}
+
+.activities-container,
+.activity-detail-container {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+}
+
+/* MAIN PAGE HERO */
+
+.activities-intro {
+  padding: 75px 20px 55px;
+  text-align: center;
+  background: #fff9ed;
+}
+
+.activities-intro span,
+.activity-section-label {
+  color: #d71920;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.activities-intro h1 {
+  max-width: 800px;
+  margin: 15px auto;
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.activities-intro p {
+  max-width: 650px;
+  margin: auto;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ACTIVITY CARDS */
+
+.activities-list {
+  padding: 65px 0 85px;
+}
+
+.activities-list-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.activities-list-heading h2 {
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.activities-list-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.activities-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #171717;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.activities-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px #00000012;
+}
+
+.activities-card-icon {
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #fff0e9;
+  font-size: 30px;
+  margin-bottom: 19px;
+}
+
+.activities-card h3 {
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 10px;
+}
+
+.activities-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.activities-card-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  color: #d71920;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* DETAIL PAGE HERO */
+
+.activity-detail-page {
+  background: #fff;
+  color: #171717;
+}
+
+.activity-detail-hero {
+  padding: 30px 0 75px;
+  background: #fff8ed;
+}
+
+.activity-detail-hero.pink { background: #fff0f3; }
+.activity-detail-hero.orange { background: #fff3e8; }
+.activity-detail-hero.blue { background: #edf5ff; }
+.activity-detail-hero.cyan { background: #eafaff; }
+.activity-detail-hero.yellow { background: #fff9df; }
+.activity-detail-hero.green { background: #eff8ed; }
+
+.activity-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #555;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.activity-hero-content {
+  max-width: 760px;
+  margin: 55px auto 0;
+  text-align: center;
+}
+
+.activity-emoji {
+  width: 95px;
+  height: 95px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  border-radius: 28px;
+  background: #ffffffc9;
+  font-size: 53px;
+  box-shadow: 0 8px 30px #00000009;
+}
+
+.activity-eyebrow {
+  color: #d71920;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.activity-hero-content h1 {
+  font-size: clamp(35px, 5vw, 57px);
+  line-height: 1.12;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.activity-hero-content > p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.activity-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 27px;
+  padding: 14px 23px;
+  border-radius: 5px;
+  background: #d71920;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s ease;
+}
+
+.activity-cta:hover {
+  background: #ad1118;
+  transform: translateY(-3px);
+}
+
+/* DETAIL CONTENT */
+
+.activity-detail-content {
+  padding: 75px 0;
+}
+
+.activity-content-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.activity-content-main h2 {
+  margin: 13px 0 18px;
+  font-size: clamp(28px, 3.5vw, 40px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.activity-content-main p {
+  color: #777;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.activity-features-card {
+  padding: 30px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px #00000008;
+}
+
+.activity-features-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 22px;
+}
+
+.activity-features-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.activity-features-card li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+  font-size: 13px;
+}
+
+.activity-features-card li:last-child {
+  border-bottom: 0;
+}
+
+.activity-features-card li svg {
+  color: #d71920;
+  flex-shrink: 0;
+}
+
+/* BOTTOM CTA */
+
+.activity-bottom-cta {
+  padding: 40px 0;
+  background: #fff8e8;
+}
+
+.activity-bottom-cta > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.activity-bottom-cta span {
+  color: #d71920;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.activity-bottom-cta h2 {
+  max-width: 650px;
+  margin: 9px 0 0;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+}
+
+.activity-bottom-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  padding: 14px 20px;
+  background: #d71920;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .activities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .activity-content-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 550px) {
+  .activities-intro {
+    padding: 55px 20px 40px;
+  }
+
+  .activities-list {
+    padding: 45px 0 60px;
+  }
+
+  .activities-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .activities-card {
+    min-height: 220px;
+    padding: 22px;
+  }
+
+  .activity-detail-hero {
+    padding: 25px 0 55px;
+  }
+
+  .activity-hero-content {
+    margin-top: 40px;
+  }
+
+  .activity-detail-content {
+    padding: 50px 0;
+  }
+
+  .activity-features-card {
+    padding: 22px;
+  }
+
+  .activity-bottom-cta > div {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

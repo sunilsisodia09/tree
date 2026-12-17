@@ -1,0 +1,35 @@
+﻿@import "../activities.css";
+
+/* TABLE AND FLOOR TOYS THEME */
+
+.activity-detail-hero,
+.activity-detail-hero.yellow {
+  background: linear-gradient(135deg, #fff9df, #ffe9a0);
+}
+
+.activity-emoji {
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(140, 100, 0, 0.12);
+}
+
+.activity-eyebrow {
+  color: #b47c00;
+}
+
+.activity-features-card {
+  border-top: 4px solid #f5c400;
+}
+
+.activity-features-card li svg {
+  color: #d19a00;
+}
+
+.activity-bottom-cta {
+  background: linear-gradient(120deg, #fff5cf, #fffaf0);
+}
+
+@media (max-width: 600px) {
+  .activity-detail-hero {
+    padding: 42px 18px 55px;
+  }
+}

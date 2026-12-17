@@ -1,0 +1,319 @@
+
+.gallery-page {
+  background: #fff;
+  min-height: 100vh;
+  color: #252525;
+}
+
+.gallery-page-container {
+  width: min(1250px, 92%);
+  margin: 0 auto;
+}
+
+.gallery-intro {
+  padding: 65px 0 35px;
+  background: #fff;
+}
+
+.gallery-eyebrow {
+  display: inline-block;
+  color: #d71920;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.gallery-intro h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 900;
+  margin: 0 0 14px;
+  color: #252525;
+}
+
+.gallery-intro h1 span {
+  color: #d71920;
+}
+
+.gallery-intro p {
+  max-width: 760px;
+  color: #686868;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.gallery-content {
+  padding: 25px 0 90px;
+}
+
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 38px;
+}
+
+.gallery-filter {
+  padding: 13px 23px;
+  border: 1px solid #e5e5e5;
+  border-radius: 5px;
+  background: #fff;
+  color: #555;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.gallery-filter:hover {
+  border-color: #d71920;
+  color: #d71920;
+}
+
+.gallery-filter.active {
+  background: #d71920;
+  border-color: #d71920;
+  color: #fff;
+  box-shadow: 0 7px 18px rgba(215, 25, 32, .17);
+}
+
+.gallery-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gallery-photo-card {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #eee;
+}
+
+.gallery-photo-image {
+  position: relative;
+  width: 100%;
+  height: 345px;
+  overflow: hidden;
+  background: #eee;
+}
+
+.gallery-photo-image img {
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.gallery-photo-card:hover .gallery-photo-image img {
+  transform: scale(1.06);
+}
+
+.gallery-photo-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,.05) 15%,
+    rgba(0,0,0,.05) 40%,
+    rgba(0,0,0,.82) 100%
+  );
+}
+
+.gallery-photo-category {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  z-index: 2;
+  padding: 11px 17px;
+  border-radius: 4px;
+  background: #ffc629;
+  color: #65151b;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.gallery-photo-details {
+  position: absolute;
+  z-index: 2;
+  left: 25px;
+  right: 25px;
+  bottom: 23px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.gallery-photo-details h2 {
+  color: #fff;
+  font-size: 23px;
+  font-weight: 900;
+  margin: 0 0 9px;
+}
+
+.gallery-photo-details p {
+  color: rgba(255,255,255,.9);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.gallery-expand {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #ffc629;
+  color: #65151b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.gallery-expand:hover {
+  background: #fff;
+  transform: rotate(45deg);
+}
+
+.gallery-empty {
+  padding: 40px;
+  text-align: center;
+  background: #fff8e1;
+  border-radius: 8px;
+}
+
+.gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  padding: 35px;
+  background: rgba(0,0,0,.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-lightbox-image {
+  position: relative;
+  width: min(100%, 1050px);
+  height: min(80vh, 750px);
+}
+
+.gallery-lightbox-image img {
+  object-fit: contain;
+}
+
+.gallery-close {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  z-index: 2;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background: #d71920;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+@media (max-width: 950px) {
+  .gallery-photo-image {
+    height: 300px;
+  }
+
+  .gallery-photo-grid {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .gallery-intro {
+    padding: 48px 0 25px;
+  }
+
+  .gallery-intro h1 {
+    font-size: 32px;
+  }
+
+  .gallery-intro p {
+    font-size: 14px;
+  }
+
+  .gallery-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scrollbar-width: thin;
+  }
+
+  .gallery-filter {
+    flex-shrink: 0;
+    padding: 11px 18px;
+    font-size: 14px;
+  }
+
+  .gallery-photo-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .gallery-photo-image {
+    height: 280px;
+  }
+
+  .gallery-photo-category {
+    top: 17px;
+    left: 17px;
+    padding: 9px 13px;
+  }
+
+  .gallery-photo-details {
+    left: 17px;
+    right: 17px;
+    bottom: 17px;
+    gap: 10px;
+  }
+
+  .gallery-photo-details h2 {
+    font-size: 19px;
+  }
+
+  .gallery-photo-details p {
+    font-size: 12px;
+  }
+
+  .gallery-expand {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+  }
+
+  .gallery-lightbox {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .gallery-photo-image {
+    height: 245px;
+  }
+
+  .gallery-photo-details h2 {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-photo-image img,
+  .gallery-filter,
+  .gallery-expand {
+    transition: none;
+  }
+}

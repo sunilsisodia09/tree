@@ -1,0 +1,760 @@
+
+/* =========================================
+   BANYAN TREE SCHOOL - CONTACT PAGE
+   Complete Responsive CSS
+   Colors: Red / Yellow / White / Black
+========================================= */
+
+:root {
+  --contact-red: #d71920;
+  --contact-red-dark: #ae1017;
+  --contact-yellow: #f5c400;
+  --contact-black: #171717;
+  --contact-text: #555;
+  --contact-muted: #888;
+  --contact-white: #fff;
+  --contact-bg: #fffaf5;
+  --contact-border: #eaeaea;
+  --contact-whatsapp: #20a957;
+}
+
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.admission-form-section {
+  width: 100%;
+  padding: 90px 20px;
+  background: var(--contact-bg);
+  overflow: hidden;
+}
+
+.admission-form-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.admission-form-heading {
+  max-width: 720px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.admission-form-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--contact-red);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.admission-form-heading h2 {
+  margin: 18px 0 14px;
+  color: var(--contact-black);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.admission-form-heading h2 span {
+  color: var(--contact-red);
+}
+
+.admission-form-heading > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--contact-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT INFORMATION GRID
+========================================= */
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 45px 0;
+}
+
+.contact-info-card {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 22px 17px;
+  color: var(--contact-black);
+  background: var(--contact-white);
+  border: 1px solid var(--contact-border);
+  border-radius: 13px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--contact-red);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.contact-info-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--contact-red);
+  background: #fff0f0;
+  border-radius: 12px;
+}
+
+.contact-info-icon.whatsapp-icon {
+  color: var(--contact-white);
+  background: var(--contact-whatsapp);
+}
+
+.contact-info-card span {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--contact-red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.contact-info-card h3 {
+  margin: 0 0 5px;
+  color: var(--contact-black);
+  font-size: 14px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.contact-info-card p {
+  margin: 0;
+  color: var(--contact-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.contact-info-arrow {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: #aaa;
+}
+
+/* =========================================
+   MAIN FORM AND BRANCH LAYOUT
+========================================= */
+
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: start;
+  gap: 35px;
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.admission-form-card {
+  width: 100%;
+  min-width: 0;
+  padding: 35px;
+  background: var(--contact-white);
+  border: 1px solid var(--contact-border);
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.055);
+}
+
+.admission-form-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 25px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--contact-border);
+}
+
+.admission-form-card-heading > div:first-child {
+  min-width: 0;
+}
+
+.admission-form-card-heading span {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--contact-red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.admission-form-card-heading h3 {
+  margin: 0 0 8px;
+  color: var(--contact-black);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.admission-form-card-heading p {
+  margin: 0;
+  color: var(--contact-muted);
+  font-size: 13px;
+}
+
+.admission-form-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--contact-red);
+  background: #fff0f0;
+  border-radius: 15px;
+}
+
+/* =========================================
+   FORM STRUCTURE
+========================================= */
+
+.admission-contact-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.admission-contact-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admission-contact-form .form-field {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.admission-contact-form .form-field label {
+  display: block;
+  margin: 0;
+  color: #222;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admission-contact-form .form-field label span:not(.optional) {
+  color: var(--contact-red);
+}
+
+.admission-contact-form .form-field label .optional {
+  color: #999;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* =========================================
+   INPUT / SELECT / TEXTAREA
+========================================= */
+
+.admission-contact-form input,
+.admission-contact-form select,
+.admission-contact-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 14px 16px;
+  color: #222;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  box-sizing: border-box;
+}
+
+.admission-contact-form input,
+.admission-contact-form select {
+  height: 51px;
+}
+
+.admission-contact-form textarea {
+  min-height: 120px;
+  height: auto;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.admission-contact-form input::placeholder,
+.admission-contact-form textarea::placeholder {
+  color: #aaa;
+  opacity: 1;
+}
+
+.admission-contact-form select {
+  cursor: pointer;
+  appearance: auto;
+}
+
+.admission-contact-form input:focus,
+.admission-contact-form select:focus,
+.admission-contact-form textarea:focus {
+  border-color: var(--contact-red);
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.09);
+}
+
+.admission-contact-form input:hover,
+.admission-contact-form select:hover,
+.admission-contact-form textarea:hover {
+  border-color: #ccc;
+}
+
+.admission-contact-form input:focus:hover,
+.admission-contact-form select:focus:hover,
+.admission-contact-form textarea:focus:hover {
+  border-color: var(--contact-red);
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.admission-contact-form .contact-submit-btn {
+  width: 100%;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 22px;
+  margin: 0;
+  color: #fff;
+  background: var(--contact-red);
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.admission-contact-form .contact-submit-btn:hover {
+  color: #fff;
+  background: var(--contact-red-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(215, 25, 32, 0.2);
+}
+
+.admission-contact-form .contact-submit-btn svg {
+  flex-shrink: 0;
+}
+
+.admission-contact-form .contact-submit-btn:active {
+  transform: scale(0.98);
+}
+
+/* =========================================
+   FORM NOTE
+========================================= */
+
+.admission-contact-form .form-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: -8px 0 0;
+  color: var(--contact-muted);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* =========================================
+   BRANCH INFORMATION
+========================================= */
+
+.contact-branches {
+  min-width: 0;
+  padding: 10px 0;
+}
+
+.contact-side-eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--contact-red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.contact-branches > h3 {
+  margin: 8px 0 12px;
+  color: var(--contact-black);
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.contact-branches > h3 span {
+  color: var(--contact-red);
+}
+
+.contact-side-description {
+  margin: 0 0 25px;
+  color: var(--contact-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   BRANCH CARDS
+========================================= */
+
+.branch-card {
+  padding: 20px;
+  margin-bottom: 20px;
+  background: #fff;
+  border: 1px solid var(--contact-border);
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.035);
+  transition: all 0.3s ease;
+}
+
+.branch-card:hover {
+  border-color: #f0b5b7;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.branch-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.branch-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--contact-red);
+  background: #fff0f0;
+  border-radius: 10px;
+}
+
+.branch-heading h4 {
+  margin: 0;
+  color: var(--contact-black);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.branch-address {
+  margin: 0 0 13px;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.branch-phone,
+.branch-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 15px 14px 0;
+  color: var(--contact-red);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.branch-map-link {
+  color: #222;
+}
+
+.branch-phone:hover,
+.branch-map-link:hover {
+  color: var(--contact-red-dark);
+}
+
+/* =========================================
+   GOOGLE MAP
+========================================= */
+
+.branch-map {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.branch-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* =========================================
+   WHATSAPP CTA
+========================================= */
+
+.contact-whatsapp-cta {
+  width: 100%;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 20px;
+  color: #fff;
+  background: var(--contact-whatsapp);
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-whatsapp-cta:hover {
+  color: #fff;
+  background: #168b45;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   BOTTOM MESSAGE
+========================================= */
+
+.admission-form-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 45px;
+  text-align: center;
+}
+
+.admission-form-bottom p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.admission-form-bottom strong {
+  color: var(--contact-red);
+}
+
+.admission-bottom-line {
+  width: 55px;
+  height: 1px;
+  flex-shrink: 0;
+  background: #e5c9a5;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .contact-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-branches {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .admission-form-section {
+    padding: 65px 16px;
+  }
+
+  .admission-form-heading {
+    margin-bottom: 30px;
+  }
+
+  .admission-form-heading h2 {
+    font-size: 34px;
+  }
+
+  .admission-form-card {
+    padding: 25px 20px;
+  }
+
+  .admission-form-card-heading h3 {
+    font-size: 21px;
+  }
+
+  .admission-contact-form .form-row {
+    grid-template-columns: 1fr;
+    gap: 21px;
+  }
+
+  .contact-main-grid {
+    gap: 35px;
+  }
+
+  .branch-map {
+    height: 200px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+  .admission-form-section {
+    padding: 50px 13px;
+  }
+
+  .admission-form-heading h2 {
+    font-size: 29px;
+  }
+
+  .admission-form-heading > p {
+    font-size: 13px;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 30px 0;
+  }
+
+  .contact-info-card {
+    padding: 16px;
+  }
+
+  .admission-form-card {
+    padding: 21px 15px;
+    border-radius: 13px;
+  }
+
+  .admission-form-card-heading {
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+  }
+
+  .admission-form-card-heading h3 {
+    font-size: 19px;
+  }
+
+  .admission-form-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+  }
+
+  .admission-contact-form {
+    gap: 18px;
+  }
+
+  .admission-contact-form input,
+  .admission-contact-form select {
+    height: 49px;
+  }
+
+  .admission-contact-form input,
+  .admission-contact-form select,
+  .admission-contact-form textarea {
+    padding: 13px;
+    font-size: 13px;
+  }
+
+  .admission-contact-form .contact-submit-btn {
+    min-height: 51px;
+    padding: 13px;
+    font-size: 12px;
+  }
+
+  .contact-branches > h3 {
+    font-size: 27px;
+  }
+
+  .branch-card {
+    padding: 15px;
+  }
+
+  .branch-map {
+    height: 190px;
+  }
+
+  .admission-form-bottom {
+    gap: 8px;
+    margin-top: 30px;
+  }
+
+  .admission-form-bottom p {
+    font-size: 12px;
+  }
+
+  .admission-bottom-line {
+    width: 20px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .admission-form-section {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .admission-form-card {
+    padding: 18px 12px;
+  }
+
+  .admission-form-heading h2 {
+    font-size: 26px;
+  }
+
+  .admission-form-card-heading h3 {
+    font-size: 17px;
+  }
+
+  .admission-form-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-info-card h3 {
+    font-size: 13px;
+  }
+}

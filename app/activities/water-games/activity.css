@@ -1,0 +1,26 @@
+﻿@import "../activities.css";
+
+.activity-detail-hero,
+.activity-detail-hero.blue {
+  background: linear-gradient(135deg, #e9faff, #c9f1ff);
+}
+
+.activity-emoji {
+  background: #ffffff;
+}
+
+.activity-eyebrow {
+  color: #159dc7;
+}
+
+.activity-features-card {
+  border-top: 4px solid #36b9df;
+}
+
+.activity-features-card li svg {
+  color: #159dc7;
+}
+
+.activity-bottom-cta {
+  background: linear-gradient(120deg, #eafaff, #f5fcff);
+}

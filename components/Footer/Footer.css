@@ -1,0 +1,345 @@
+
+/* =========================================
+   FOOTER MAIN
+========================================= */
+
+.school-footer {
+  width: 100%;
+  font-family: inherit;
+  position: relative;
+}
+
+.footer-main {
+  background: #414743;
+  padding: 75px 0 65px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-main::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  border: 35px solid rgba(255, 229, 0, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.footer-main::after {
+  content: "";
+  position: absolute;
+  bottom: -130px;
+  left: -100px;
+  width: 300px;
+  height: 300px;
+  border: 35px solid rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.footer-container {
+  width: min(1320px, 92%);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr 1fr 1.4fr;
+  gap: 45px;
+}
+
+/* =========================================
+   BRAND
+========================================= */
+
+.footer-about {
+  max-width: 340px;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 92px;
+  height: 92px;
+  background: #ffffff;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  overflow: hidden;
+  border: 3px solid #ffe500;
+}
+
+.footer-logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 5px;
+}
+
+.footer-school-name {
+  color: #ffffff;
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 900;
+  margin: 0 0 15px;
+}
+
+.footer-school-name span {
+  display: block;
+  color: #ffe500;
+}
+
+.footer-description {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 24px;
+}
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.footer-socials a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #174b2b;
+  background: #ffe500;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #ffffff;
+  color: #d71920;
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   FOOTER HEADINGS
+========================================= */
+
+.footer-heading {
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 10px 0 28px;
+  padding-bottom: 14px;
+  position: relative;
+}
+
+.footer-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 48px;
+  height: 3px;
+  border-radius: 5px;
+  background: #ffe500;
+}
+
+/* =========================================
+   QUICK LINKS
+========================================= */
+
+.footer-link-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer-link-list li {
+  margin-bottom: 15px;
+}
+
+.footer-link-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.footer-link-list a svg {
+  color: #ffe500;
+  flex-shrink: 0;
+}
+
+.footer-link-list a:hover {
+  color: #ffe500;
+  transform: translateX(5px);
+}
+
+/* =========================================
+   CONTACT BRANCHES
+========================================= */
+
+.footer-branch {
+  margin-bottom: 24px;
+}
+
+.footer-branch h4 {
+  color: #ffe500;
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0 0 13px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-bottom: 12px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  line-height: 1.7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact-item svg {
+  flex-shrink: 0;
+  color: #ffe500;
+  margin-top: 2px;
+}
+
+.footer-contact-item p {
+  margin: 0;
+}
+
+a.footer-contact-item:hover {
+  color: #ffe500;
+}
+
+/* =========================================
+   BOTTOM FOOTER
+========================================= */
+
+.footer-bottom {
+  background: #10351f;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 20px 0;
+}
+
+.footer-bottom-container {
+  width: min(1320px, 92%);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  margin: 0;
+}
+
+.footer-made {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-made svg {
+  color: #ffe500;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px 55px;
+  }
+
+  .footer-about {
+    max-width: 100%;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .footer-main {
+    padding: 55px 0 40px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-about {
+    max-width: 100%;
+  }
+
+  .footer-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .footer-school-name {
+    font-size: 21px;
+  }
+
+  .footer-heading {
+    font-size: 18px;
+    margin: 0 0 22px;
+  }
+
+  .footer-link-list li {
+    margin-bottom: 13px;
+  }
+
+  .footer-bottom-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 380px) {
+  .footer-container,
+  .footer-bottom-container {
+    width: 90%;
+  }
+
+  .footer-description {
+    font-size: 13px;
+  }
+
+  .footer-contact-item {
+    font-size: 12px;
+  }
+}

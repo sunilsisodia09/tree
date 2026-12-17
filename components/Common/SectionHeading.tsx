@@ -1,0 +1,11 @@
+type Props = { eyebrow: string; title: string; description?: string; centered?: boolean };
+
+export default function SectionHeading({ eyebrow, title, description, centered = false }: Props) {
+  return (
+    <div className="section-heading" style={centered ? { marginInline: "auto", textAlign: "center" } : undefined}>
+      <span className="eyebrow">{eyebrow}</span>
+      <h2>{title}</h2>
+      {description && <p style={centered ? { marginInline: "auto" } : undefined}>{description}</p>}
+    </div>
+  );
+}

@@ -1,0 +1,340 @@
+
+/* =========================================
+   FACULTY PAGE
+   BANYAN TREE SCHOOL
+========================================= */
+
+.faculty-page {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: #202020;
+}
+
+/* INTRO SECTION */
+
+.faculty-intro {
+  width: min(900px, calc(100% - 40px));
+  margin: 70px auto 60px;
+  text-align: center;
+}
+
+.faculty-intro > span,
+.faculty-directory-heading > span {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #d71920;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.faculty-intro h2 {
+  margin: 0 0 18px;
+  color: #202020;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.faculty-intro h2 span {
+  color: #d71920;
+}
+
+.faculty-intro p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #686868;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* DIRECTORY */
+
+.faculty-directory {
+  width: min(1200px, calc(100% - 50px));
+  margin: 0 auto;
+  padding: 10px 0 90px;
+}
+
+.faculty-directory-heading {
+  margin-bottom: 38px;
+  text-align: center;
+}
+
+.faculty-directory-heading h2 {
+  margin: 0 0 10px;
+  color: #202020;
+  font-size: clamp(28px, 3.5vw, 40px);
+  font-weight: 800;
+}
+
+.faculty-directory-heading p {
+  margin: 0;
+  color: #777;
+  font-size: 15px;
+}
+
+/* GRID */
+
+.faculty-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* CARD */
+
+.school-faculty-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #ededed;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.school-faculty-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.11);
+}
+
+/* =========================================
+   FULL IMAGE - NO CROPPING
+========================================= */
+
+.school-faculty-image {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  background: #f7f7f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.school-faculty-image img {
+  object-fit: contain !important;
+  object-position: center center !important;
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  transition: transform 0.4s ease;
+}
+
+.school-faculty-card:hover .school-faculty-image img {
+  transform: scale(1.025);
+}
+
+/* DETAILS */
+
+.school-faculty-details {
+  padding: 22px 22px 24px;
+}
+
+.school-faculty-label {
+  display: inline-block;
+  padding: 7px 10px;
+  border-radius: 5px;
+  background: #fff0f0;
+  color: #d71920;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.school-faculty-details h3 {
+  margin: 14px 0 19px;
+  color: #202020;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+/* INFORMATION */
+
+.school-faculty-info {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.school-faculty-info > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.school-faculty-info > div:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.school-faculty-info span {
+  color: #999;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.school-faculty-info strong {
+  color: #444;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .faculty-directory {
+    width: min(850px, calc(100% - 40px));
+  }
+
+  .faculty-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .school-faculty-image {
+    height: 330px;
+  }
+
+  .faculty-intro {
+    margin-top: 55px;
+    margin-bottom: 45px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .faculty-intro {
+    width: calc(100% - 36px);
+    margin: 42px auto;
+  }
+
+  .faculty-intro h2 {
+    font-size: 29px;
+  }
+
+  .faculty-intro p {
+    font-size: 14px;
+  }
+
+  .faculty-directory {
+    width: calc(100% - 28px);
+    padding-bottom: 55px;
+  }
+
+  .faculty-directory-heading {
+    margin-bottom: 25px;
+  }
+
+  .faculty-directory-heading h2 {
+    font-size: 28px;
+  }
+
+  .faculty-directory-heading p {
+    font-size: 13px;
+  }
+
+  .faculty-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .school-faculty-card {
+    border-radius: 12px;
+  }
+
+  .school-faculty-image {
+    height: 230px;
+    padding: 5px;
+  }
+
+  .school-faculty-image img {
+    padding: 0;
+    object-fit: contain !important;
+  }
+
+  .school-faculty-details {
+    padding: 14px 11px 16px;
+  }
+
+  .school-faculty-label {
+    padding: 6px 7px;
+    font-size: 8px;
+    letter-spacing: 0.4px;
+  }
+
+  .school-faculty-details h3 {
+    margin: 11px 0 13px;
+    font-size: 15px;
+  }
+
+  .school-faculty-info {
+    gap: 10px;
+  }
+
+  .school-faculty-info > div {
+    gap: 4px;
+    padding-bottom: 9px;
+  }
+
+  .school-faculty-info span {
+    font-size: 9px;
+    letter-spacing: 0.3px;
+  }
+
+  .school-faculty-info strong {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .faculty-card-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .school-faculty-image {
+    height: 300px;
+  }
+
+  .school-faculty-details {
+    padding: 18px;
+  }
+
+  .school-faculty-details h3 {
+    font-size: 19px;
+  }
+
+  .school-faculty-info strong {
+    font-size: 13px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .school-faculty-card,
+  .school-faculty-image img {
+    transition: none;
+  }
+
+  .school-faculty-card:hover {
+    transform: none;
+  }
+}
