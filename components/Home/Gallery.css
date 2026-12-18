@@ -1,437 +1,392 @@
 
-/* =========================================
-   BANYAN TREE SCHOOL - GALLERY SECTION
-========================================= */
+/* ================================
+   HOME GALLERY SECTION
+================================ */
 
-.school-gallery {
+.home-gallery {
+  position: relative;
   width: 100%;
-  padding: 85px 20px;
-  background: #fff;
+  padding: 100px 24px;
+  background: #fffdf8;
   overflow: hidden;
 }
 
-.gallery-container {
+.home-gallery-container {
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
 }
 
-/* =========================================
+/* ================================
    SECTION HEADING
-========================================= */
+================================ */
 
-.gallery-heading {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 30px;
-  margin-bottom: 38px;
+.home-gallery-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
 }
 
-.gallery-heading-content {
-  max-width: 680px;
-}
-
-.gallery-eyebrow {
+.home-gallery-heading > span {
   display: inline-block;
-  margin-bottom: 13px;
+  margin-bottom: 16px;
   color: #d71920;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
   text-transform: uppercase;
 }
 
-.gallery-heading-content h2 {
-  margin: 0 0 15px;
-  color: #171717;
-  font-size: clamp(32px, 4vw, 46px);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -1.5px;
-}
-
-.gallery-heading-content h2 span {
-  color: #d71920;
-}
-
-.gallery-heading-content p {
-  max-width: 620px;
+.home-gallery-heading h2 {
   margin: 0;
-  color: #666;
-  font-size: 15px;
-  line-height: 1.8;
-}
-
-.gallery-view-all {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  flex-shrink: 0;
-  padding: 13px 21px;
-  border: 1px solid #d71920;
-  border-radius: 50px;
-  background: #d71920;
-  color: #fff;
-  font-size: 13px;
+  color: #174b2b;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
   font-weight: 700;
-  text-decoration: none;
-  transition: all 0.3s ease;
+  line-height: 1.2;
+  letter-spacing: -1px;
 }
 
-.gallery-view-all:hover {
-  background: #b81017;
-  border-color: #b81017;
-  transform: translateY(-3px);
+.home-gallery-heading p {
+  max-width: 600px;
+  margin: 18px auto 0;
+  color: #6f756e;
+  font-size: 15px;
+  line-height: 1.9;
 }
 
-/* =========================================
+/* ================================
    GALLERY GRID
-========================================= */
+================================ */
 
-.gallery-grid {
+.home-gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 28px;
+  align-items: stretch;
 }
 
-.gallery-card {
-  display: block;
+/* ================================
+   GALLERY CARD
+================================ */
+
+.home-gallery-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  color: inherit;
-  text-decoration: none;
-  border-radius: 18px;
   overflow: hidden;
-  background: #f5f5f5;
-  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.07);
+  background: #ffffff;
+  border: 1px solid #e9e9df;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 8px 30px rgba(23, 75, 43, 0.06);
   transition:
-    transform 0.35s ease,
-    box-shadow 0.35s ease;
+    transform 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
 }
 
-.gallery-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.13);
+.home-gallery-card:hover {
+  transform: translateY(-9px);
+  border-color: #d71920;
+  box-shadow: 0 20px 45px rgba(23, 75, 43, 0.13);
 }
 
-/* =========================================
-   IMAGE
-========================================= */
+/* ================================
+   GALLERY IMAGE
+================================ */
 
-.gallery-image {
+.home-gallery-image {
   position: relative;
   width: 100%;
-  height: 310px;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
-  background: #eee;
-  isolation: isolate;
+  background: #f1f3eb;
 }
 
-.gallery-image img {
+.home-gallery-image::after {
   position: absolute;
   inset: 0;
-  z-index: 0;
+  content: "";
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.02),
+    rgba(0, 0, 0, 0.18)
+  );
+  opacity: 0.5;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.home-gallery-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
-  transition: transform 0.6s ease;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 
-.gallery-card:hover .gallery-image img {
-  transform: scale(1.07);
+.home-gallery-card:hover .home-gallery-image img {
+  transform: scale(1.09);
 }
 
-/* =========================================
-   IMAGE OVERLAY
-========================================= */
-
-.gallery-image-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0.05) 0%,
-    rgba(0, 0, 0, 0.08) 35%,
-    rgba(0, 0, 0, 0.82) 100%
-  );
+.home-gallery-card:hover .home-gallery-image::after {
+  opacity: 0.85;
 }
 
-/* =========================================
-   CATEGORY LABEL
-========================================= */
+/* ================================
+   CARD CONTENT
+================================ */
 
-.gallery-card-top {
-  position: absolute;
-  top: 18px;
-  left: 18px;
-  z-index: 2;
+.home-gallery-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px 24px 27px;
 }
 
-.gallery-category-label {
-  display: inline-block;
-  padding: 8px 14px;
-  border-radius: 30px;
-  background: #ffe500;
-  color: #171717;
-  font-size: 11px;
+.home-gallery-content h3 {
+  margin: 0;
+  color: #174b2b;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.home-gallery-card:hover .home-gallery-content h3 {
+  color: #d71920;
+}
+
+.home-gallery-content p {
+  margin: 12px 0 22px;
+  color: #73786f;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ================================
+   EXPLORE LINK
+================================ */
+
+.home-gallery-content > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: auto;
+  color: #d71920;
+  font-size: 12px;
   font-weight: 800;
-  letter-spacing: 0.4px;
+  letter-spacing: 1.3px;
   text-transform: uppercase;
 }
 
-/* =========================================
-   CARD CONTENT
-========================================= */
-
-.gallery-card-content {
-  position: absolute;
-  right: 20px;
-  bottom: 20px;
-  left: 20px;
-  z-index: 2;
-  color: #fff;
+.home-gallery-content > span svg {
+  transition: transform 0.3s ease;
 }
 
-.gallery-card-content h3 {
-  margin: 0 0 9px;
-  color: #fff;
-  font-size: 21px;
-  font-weight: 800;
-  line-height: 1.3;
+.home-gallery-card:hover .home-gallery-content > span svg {
+  transform: translateX(6px);
 }
 
-.gallery-card-content p {
-  margin: 0 0 15px;
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 13px;
-  line-height: 1.6;
-}
+/* ================================
+   VIEW FULL GALLERY
+================================ */
 
-.gallery-explore {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: #ffe500;
-  font-size: 12px;
-  font-weight: 800;
-  transition: gap 0.3s ease;
-}
-
-.gallery-card:hover .gallery-explore {
-  gap: 13px;
-}
-
-/* =========================================
-   BOTTOM CTA
-========================================= */
-
-.gallery-bottom {
+.home-gallery-footer {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-  margin-top: 45px;
-  padding: 32px 38px;
-  border-radius: 18px;
-  background: #d71920;
+  justify-content: center;
+  margin-top: 48px;
 }
 
-.gallery-bottom-content {
-  max-width: 650px;
-}
-
-.gallery-bottom-label {
-  display: block;
-  margin-bottom: 10px;
-  color: #ffe500;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-}
-
-.gallery-bottom-content h3 {
-  margin: 0;
-  color: #fff;
-  font-size: clamp(21px, 3vw, 29px);
-  font-weight: 800;
-  line-height: 1.35;
-}
-
-.gallery-bottom-button {
+.home-gallery-footer a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  flex-shrink: 0;
-  padding: 14px 23px;
-  border-radius: 50px;
-  background: #ffe500;
-  color: #171717;
-  font-size: 13px;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 28px;
+  color: #ffffff;
+  background: #174b2b;
+  border: 1px solid #174b2b;
+  border-radius: 5px;
+  font-size: 12px;
   font-weight: 800;
+  letter-spacing: 1.2px;
   text-decoration: none;
-  transition: all 0.3s ease;
+  text-transform: uppercase;
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease;
 }
 
-.gallery-bottom-button:hover {
-  background: #fff;
+.home-gallery-footer a:hover {
+  background: #d71920;
+  border-color: #d71920;
   transform: translateY(-3px);
 }
 
-/* =========================================
-   TABLET RESPONSIVE
-========================================= */
+.home-gallery-footer a svg {
+  transition: transform 0.3s ease;
+}
 
-@media (max-width: 950px) {
-  .school-gallery {
+.home-gallery-footer a:hover svg {
+  transform: translateX(5px);
+}
+
+/* ================================
+   LARGE TABLETS
+================================ */
+
+@media (max-width: 1024px) {
+  .home-gallery {
+    padding: 80px 22px;
+  }
+
+  .home-gallery-grid {
+    gap: 20px;
+  }
+
+  .home-gallery-content {
+    padding: 22px 19px 24px;
+  }
+
+  .home-gallery-content h3 {
+    font-size: 20px;
+  }
+}
+
+/* ================================
+   TABLETS
+================================ */
+
+@media (max-width: 768px) {
+  .home-gallery {
     padding: 70px 20px;
   }
 
-  .gallery-grid {
+  .home-gallery-heading {
+    margin-bottom: 38px;
+  }
+
+  .home-gallery-heading h2 {
+    font-size: 34px;
+  }
+
+  .home-gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
 
-  .gallery-image {
-    height: 290px;
+  .home-gallery-content {
+    padding: 20px;
   }
 
-  .gallery-bottom {
-    padding: 28px;
-  }
-}
-
-/* =========================================
-   MOBILE RESPONSIVE
-========================================= */
-
-@media (max-width: 600px) {
-  .school-gallery {
-    padding: 55px 16px;
-  }
-
-  .gallery-heading {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    margin-bottom: 27px;
-  }
-
-  .gallery-heading-content h2 {
-    font-size: 32px;
-    letter-spacing: -0.8px;
-  }
-
-  .gallery-heading-content p {
-    font-size: 13px;
-    line-height: 1.7;
-  }
-
-  .gallery-view-all {
-    padding: 11px 18px;
-    font-size: 12px;
-  }
-
-  .gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 13px;
-  }
-
-  .gallery-card {
-    border-radius: 13px;
-  }
-
-  .gallery-image {
-    height: 240px;
-    min-height: 240px;
-  }
-
-  .gallery-card-top {
-    top: 11px;
-    left: 10px;
-  }
-
-  .gallery-category-label {
-    padding: 6px 9px;
-    font-size: 9px;
-  }
-
-  .gallery-card-content {
-    right: 11px;
-    bottom: 13px;
-    left: 11px;
-  }
-
-  .gallery-card-content h3 {
-    margin-bottom: 6px;
-    font-size: 15px;
-  }
-
-  .gallery-card-content p {
-    margin-bottom: 9px;
-    font-size: 11px;
-    line-height: 1.45;
-  }
-
-  .gallery-explore {
-    gap: 5px;
-    font-size: 10px;
-  }
-
-  .gallery-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    margin-top: 30px;
-    padding: 25px 20px;
-    border-radius: 14px;
-  }
-
-  .gallery-bottom-content h3 {
-    font-size: 22px;
-  }
-
-  .gallery-bottom-button {
-    padding: 12px 19px;
-    font-size: 12px;
-  }
-}
-
-/* =========================================
-   SMALL MOBILE
-========================================= */
-
-@media (max-width: 380px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
-    gap: 17px;
-  }
-
-  .gallery-image {
-    height: 260px;
-  }
-
-  .gallery-card-content h3 {
+  .home-gallery-content h3 {
     font-size: 19px;
   }
 
-  .gallery-card-content p {
-    font-size: 12px;
+  .home-gallery-content p {
+    font-size: 13px;
+  }
+
+  .home-gallery-footer {
+    margin-top: 38px;
   }
 }
 
-/* =========================================
-   REDUCED MOTION
-========================================= */
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 520px) {
+  .home-gallery {
+    padding: 58px 16px;
+  }
+
+  .home-gallery-heading {
+    margin-bottom: 30px;
+  }
+
+  .home-gallery-heading > span {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .home-gallery-heading h2 {
+    font-size: 29px;
+    line-height: 1.25;
+  }
+
+  .home-gallery-heading p {
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .home-gallery-card {
+    border-radius: 11px;
+  }
+
+  .home-gallery-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .home-gallery-content {
+    padding: 20px 19px 22px;
+  }
+
+  .home-gallery-content h3 {
+    font-size: 21px;
+  }
+
+  .home-gallery-content p {
+    margin: 9px 0 17px;
+    font-size: 13px;
+  }
+
+  .home-gallery-footer {
+    margin-top: 30px;
+  }
+
+  .home-gallery-footer a {
+    width: 100%;
+    min-height: 50px;
+    font-size: 11px;
+  }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 360px) {
+  .home-gallery-heading h2 {
+    font-size: 26px;
+  }
+
+  .home-gallery-content h3 {
+    font-size: 19px;
+  }
+}
+
+/* ================================
+   ACCESSIBILITY
+================================ */
 
 @media (prefers-reduced-motion: reduce) {
-  .gallery-card,
-  .gallery-image img,
-  .gallery-view-all,
-  .gallery-bottom-button {
+  .home-gallery-card,
+  .home-gallery-image img,
+  .home-gallery-content > span svg,
+  .home-gallery-footer a {
     transition: none;
   }
 }

@@ -41,6 +41,7 @@ export default function Page() {
 
           <div className="about-section-heading">
             <span>OUR LEADERSHIP</span>
+
             <h2>Guided by Vision, Inspired by Purpose</h2>
             <p>
               The people behind our educational journey inspire us to
@@ -52,7 +53,7 @@ export default function Page() {
           <div className="leader-card">
             <div className="leader-image">
               <Image
-                src="/chair.jpg"
+                src="/dir.jpeg"
                 alt="Chairman of Banyan Tree School"
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
@@ -61,15 +62,14 @@ export default function Page() {
 
             <div className="leader-content">
               <span className="leader-label">LEADERSHIP MESSAGE</span>
-              <h3>Chairman&apos;s Message</h3>
+              <h2>Col. Darshan Kumar</h2>
+             <h3>Director&apos;s Message</h3>
 
-              <div className="leader-quote">â€œ</div>
+              
 
               <p>
-                Education is the foundation upon which a bright and
-                meaningful future is built. Our aim is to create an
-                environment where every child feels encouraged to
-                explore, learn, grow and discover their potential.
+               
+An accomplished Indian Army Officer with distinguished service and a strong academic background, holding qualifications in B.A., LL.B., CAIIB, CFA, and MBA. His leadership, discipline, and commitment to excellence contribute to the school&apos;s vision of holistic education and overall student development.
               </p>
 
               <p>
@@ -90,7 +90,7 @@ export default function Page() {
           <div className="leader-card leader-reverse">
             <div className="leader-image">
               <Image
-                src="/images/about/principal.jpg"
+                 src="/chair.jpg"
                 alt="Principal of Banyan Tree School"
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
@@ -99,15 +99,12 @@ export default function Page() {
 
             <div className="leader-content">
               <span className="leader-label">ACADEMIC LEADERSHIP</span>
-              <h3>Principal&apos;s Message</h3>
+              <h2>Mr. Pratik Kumar</h2>
+            <h3>Principal&apos;s Message</h3>
 
-              <div className="leader-quote">â€œ</div>
 
               <p>
-                Every child deserves an opportunity to learn in an
-                atmosphere filled with encouragement, understanding
-                and care. We believe that learning should be joyful,
-                engaging and connected to everyday experiences.
+             A Senior Corporate and Media Professional with academic qualifications in B.Com., BCA, and MBA from IMT Ghaziabad, a top-tier institution for business education in India. He brings rich professional experience, strategic leadership, and a strong vision for academic excellence and the holistic development of students.
               </p>
 
               <p>
@@ -175,4 +172,6 @@ export default function Page() {
     </>
   );
 }
+
+
 
